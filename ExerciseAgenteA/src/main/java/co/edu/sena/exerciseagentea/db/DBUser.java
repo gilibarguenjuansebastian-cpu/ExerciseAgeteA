@@ -105,6 +105,7 @@ public class DBUser extends  DBConnection{
                 user.setPassword(resultSet.getString("Password"));
                 user.setStatus(resultSet.getString("status"));
                 user.setRole(role);
+                result.add(user); 
             }
             
             resultSet.close();

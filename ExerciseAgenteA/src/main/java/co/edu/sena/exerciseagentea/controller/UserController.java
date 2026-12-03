@@ -78,6 +78,7 @@ public class UserController implements IUserController {
             throw new Exception("El role es obligatorio");
         }
         //verificar existencia de la linea a actualizar
+        
         User userExist = find(user.getId());
         if(userExist == null)
         {
